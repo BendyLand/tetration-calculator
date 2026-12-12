@@ -1,5 +1,0 @@
-compiler = "gcc"
-path = ""
-files = ["main.c", "tetration.c", "view.c", "tui.c", "utils.c"]
-extras = "-O2 -Wall -Wextra -o main -lgmp -lm"
-run = "./main 3 4"
